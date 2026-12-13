@@ -1,3 +1,11 @@
+# What was ErikOS?
+Was an old operating system called ErikOS, made by the company Erik, now called Orbyt.
+They decided to make their own Kernel, and start from zero, so the made OrbytOS
+[OrbytOS](https://os.orbyt.im)
+
+# OLD README:
+
+
 # Your .iso is good to go, from ErikOS?
 
 <a href="https://os.erikhub.com/doc/">Documentation</a>
